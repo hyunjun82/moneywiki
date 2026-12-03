@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:12:58.444+09:00",
+  "updatedAt": "2026-12-03T18:12:21.246+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -11,7 +11,7 @@
   "retail": {
     "source": "종로금거래소",
     "sourceUrl": "https://www.jongrogx.com/",
-    "quoteDate": "2026-12-02",
+    "quoteDate": "2026-12-03",
     "unit": "원/돈",
     "vatIncludedBuy": true,
     "note": "살 때 가격은 부가세 10%를 포함한 실제 결제 금액입니다(종로금거래소 원문 고시가에 부가세를 더한 값).",
@@ -20,25 +20,25 @@
         "key": "gold24",
         "name": "순금 24K",
         "userSell": {
-          "price": 586000,
-          "change": 4000,
-          "dir": "down"
+          "price": 593000,
+          "change": 7000,
+          "dir": "up"
         },
         "userBuy": {
-          "price": 675400,
-          "change": 7700,
-          "dir": "down",
-          "priceExVat": 614000,
-          "changeExVat": 7000
+          "price": 684200,
+          "change": 8800,
+          "dir": "up",
+          "priceExVat": 622000,
+          "changeExVat": 8000
         }
       },
       {
         "key": "gold18",
         "name": "18K",
         "userSell": {
-          "price": 430800,
-          "change": 2900,
-          "dir": "down"
+          "price": 435900,
+          "change": 5100,
+          "dir": "up"
         },
         "userBuy": null
       },
@@ -46,9 +46,9 @@
         "key": "gold14",
         "name": "14K",
         "userSell": {
-          "price": 334100,
-          "change": 2200,
-          "dir": "down"
+          "price": 338100,
+          "change": 4000,
+          "dir": "up"
         },
         "userBuy": null
       },
@@ -61,11 +61,11 @@
           "dir": "none"
         },
         "userBuy": {
-          "price": 246400,
-          "change": 1100,
-          "dir": "down",
-          "priceExVat": 224000,
-          "changeExVat": 1000
+          "price": 256300,
+          "change": 9900,
+          "dir": "up",
+          "priceExVat": 233000,
+          "changeExVat": 9000
         }
       },
       {
@@ -77,11 +77,11 @@
           "dir": "none"
         },
         "userBuy": {
-          "price": 7678,
-          "change": 99,
-          "dir": "down",
-          "priceExVat": 6980,
-          "changeExVat": 90
+          "price": 8096,
+          "change": 418,
+          "dir": "up",
+          "priceExVat": 7360,
+          "changeExVat": 380
         }
       }
     ]
@@ -93,11 +93,11 @@
     "unit": "원/그램",
     "note": "하루 1회 갱신되는 전 영업일 종가입니다. 실시간 시세가 아닙니다.",
     "latest": {
-      "date": "2026-12-01",
-      "krwPerGram": 155060,
-      "krwPerDon": 581475,
-      "change": -1430,
-      "changePct": -0.91
+      "date": "2026-12-02",
+      "krwPerGram": 153600,
+      "krwPerDon": 576000,
+      "change": -1460,
+      "changePct": -0.94
     },
     "history": [
       {
@@ -1128,49 +1128,56 @@
         "krwPerDon": 581475,
         "change": -1430,
         "changePct": -0.91
+      },
+      {
+        "date": "2026-12-02",
+        "krwPerGram": 153600,
+        "krwPerDon": 576000,
+        "change": -1460,
+        "changePct": -0.94
       }
     ],
-    "fetchedDate": "2026-12-02"
+    "fetchedDate": "2026-12-03"
   },
   "fx": {
-    "usdkrw": 1326.06,
-    "change": 2.08,
-    "changePct": 0.16,
-    "dir": "up",
+    "usdkrw": 1322.28,
+    "change": -5.2,
+    "changePct": -0.39,
+    "dir": "down",
     "changeBasis": "prevClose",
     "prevClose": {
-      "date": "2026-12-01",
-      "rate": 1323.98
+      "date": "2026-12-02",
+      "rate": 1327.48
     },
     "source": "Yahoo Finance (KRW=X)"
   },
   "intl": {
     "gold": {
       "name": "금",
-      "usdPerOz": 3630.6,
-      "changePct": 0.08,
+      "usdPerOz": 3681,
+      "changePct": 0.04,
       "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-12-01",
-        "price": 3627.7
+        "date": "2026-12-02",
+        "price": 3679.5
       },
-      "krwPerGram": 154786,
-      "krwPerDon": 580448,
+      "krwPerGram": 156488,
+      "krwPerDon": 586830,
       "source": "COMEX 금 선물 (GC=F)"
     },
     "silver": {
       "name": "은",
-      "usdPerOz": 43.55,
-      "changePct": 1.76,
+      "usdPerOz": 45.53,
+      "changePct": 2.91,
       "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-12-01",
-        "price": 42.8
+        "date": "2026-12-02",
+        "price": 44.24
       },
-      "krwPerGram": 1857,
-      "krwPerDon": 6964,
+      "krwPerGram": 1935,
+      "krwPerDon": 7256,
       "source": "COMEX 은 선물 (SI=F)"
     }
   },
@@ -1179,14 +1186,14 @@
       "name": "미 10년물 국채금리",
       "symbol": "^TNX",
       "unit": "%",
-      "price": 5.05,
-      "change": 0.13,
-      "changePct": 2.66,
+      "price": 5.08,
+      "change": 0.02,
+      "changePct": 0.44,
       "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-11-30",
-        "price": 4.92
+        "date": "2026-12-01",
+        "price": 5.05
       },
       "source": "Yahoo Finance (^TNX)"
     },
@@ -1194,14 +1201,14 @@
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
       "unit": "pt",
-      "price": 104.7,
-      "change": -0.02,
-      "changePct": -0.02,
-      "dir": "down",
+      "price": 105.04,
+      "change": 0.2,
+      "changePct": 0.19,
+      "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-12-01",
-        "price": 104.72
+        "date": "2026-12-02",
+        "price": 104.84
       },
       "source": "Yahoo Finance (DX-Y.NYB)"
     },
@@ -1209,14 +1216,14 @@
       "name": "WTI 유가",
       "symbol": "CL=F",
       "unit": "$",
-      "price": 87.24,
-      "change": 0.83,
-      "changePct": 0.96,
-      "dir": "up",
+      "price": 86.25,
+      "change": -0.74,
+      "changePct": -0.85,
+      "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-12-01",
-        "price": 86.41
+        "date": "2026-12-02",
+        "price": 86.99
       },
       "source": "Yahoo Finance (CL=F)"
     }
