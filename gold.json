@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:00:11.474+09:00",
+  "updatedAt": "2026-12-04T15:58:44.861+09:00",
   "date": "2026-12-04",
   "retail": {
     "source": "한국금거래소",
@@ -153,28 +153,28 @@
     }
   },
   "reference": {
-    "xauUsd": 3756.1,
-    "usdKrw": 1316.28,
-    "asOf": "2026-12-04T11:00:09.000+09:00",
-    "basePerGram": 158955.84,
-    "basePerDon": 596084,
+    "xauUsd": 3670.4,
+    "usdKrw": 1322.38,
+    "asOf": "2026-12-04T15:58:34.000+09:00",
+    "basePerGram": 156048.91,
+    "basePerDon": 585183,
     "formula": "xauUsd / 31.1034768 * usdKrw * 3.75",
     "source": "COMEX 금 선물(GC=F) × USD/KRW — Yahoo Finance"
   },
   "intl": {
-    "xagUsd": 45.85,
-    "silverBasePerGram": 1940.34,
-    "silverBasePerDon": 7276,
+    "xagUsd": 43.59,
+    "silverBasePerGram": 1853.25,
+    "silverBasePerDon": 6950,
     "source": "COMEX 은 선물(SI=F) × USD/KRW — Yahoo Finance"
   },
   "wholesale": {
     "source": "KRX 금시장",
     "sourceUrl": "https://www.data.go.kr/data/15094805/openapi.do",
-    "date": "2026-12-02",
-    "closePerGram": 153600,
-    "closePerDon": 576000,
-    "change": -1460,
-    "changePct": -0.94,
+    "date": "2026-12-03",
+    "closePerGram": 155710,
+    "closePerDon": 583913,
+    "change": 2110,
+    "changePct": 1.37,
     "note": "전 영업일 종가 (공공데이터포털, 1~2일 지연)",
     "monthly": [
       {
@@ -209,9 +209,9 @@
       },
       {
         "month": "2026-12",
-        "date": "2026-12-02",
-        "closePerGram": 153600,
-        "closePerDon": 576000
+        "date": "2026-12-03",
+        "closePerGram": 155710,
+        "closePerDon": 583913
       }
     ]
   },
@@ -219,11 +219,11 @@
     "spread": 95000,
     "spreadPct": 13.67,
     "breakdown": {
-      "gold": 596084,
-      "craft": 35734,
+      "gold": 585183,
+      "craft": 46635,
       "vat": 63182
     },
-    "sellVsBase": 3916,
+    "sellVsBase": 14817,
     "k18Theory": 450000,
     "k18Gap": -9000,
     "k14Theory": 351000,
