@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-04T11:01:07.080+09:00",
+  "updatedAt": "2026-12-05T00:59:24.828+09:00",
   "base": "KRW",
   "source": "Yahoo Finance (시장 중간환율)",
   "note": "시장 중간환율입니다. 등락은 전일 종가 대비이며, 은행 창구·앱의 현찰 환전가는 여기에 수수료와 우대율이 적용됩니다.",
   "changeBasis": "prevClose",
-  "historyDate": "2026-12-04",
+  "historyDate": "2026-12-05",
   "rates": [
     {
       "code": "USD",
       "name": "미국 달러",
       "unit": 1,
       "region": "미주",
-      "rate": 1316.38,
-      "change": -9.2,
-      "changePct": -0.69,
+      "rate": 1317.08,
+      "change": -8.5,
+      "changePct": -0.64,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -139,7 +139,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 1316.38
+          "rate": 1317.08
         }
       ]
     },
@@ -148,9 +148,9 @@
       "name": "일본 엔",
       "unit": 100,
       "region": "일본·중화권",
-      "rate": 815,
-      "change": -10.25,
-      "changePct": -1.24,
+      "rate": 818.2,
+      "change": -7.05,
+      "changePct": -0.85,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -276,7 +276,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 815
+          "rate": 818.2
         }
       ]
     },
@@ -285,9 +285,9 @@
       "name": "유로",
       "unit": 1,
       "region": "유럽",
-      "rate": 1422.4,
-      "change": -14.21,
-      "changePct": -0.99,
+      "rate": 1426.9,
+      "change": -9.71,
+      "changePct": -0.68,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -413,7 +413,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 1422.4
+          "rate": 1426.9
         }
       ]
     },
@@ -422,20 +422,16 @@
       "name": "중국 위안",
       "unit": 1,
       "region": "일본·중화권",
-      "rate": 197.49,
-      "change": -1.69,
-      "changePct": -0.85,
-      "dir": "down",
+      "rate": 197.56,
+      "change": 0.07,
+      "changePct": 0.04,
+      "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-12-03",
-        "rate": 199.18
+        "date": "2026-12-04",
+        "rate": 197.49
       },
       "history": [
-        {
-          "date": "2026-10-26",
-          "rate": 198.91
-        },
         {
           "date": "2026-10-27",
           "rate": 199.2
@@ -551,6 +547,10 @@
         {
           "date": "2026-12-04",
           "rate": 197.49
+        },
+        {
+          "date": "2026-12-05",
+          "rate": 197.56
         }
       ]
     },
@@ -559,9 +559,9 @@
       "name": "영국 파운드",
       "unit": 1,
       "region": "유럽",
-      "rate": 1704.55,
-      "change": -20.71,
-      "changePct": -1.2,
+      "rate": 1710.05,
+      "change": -15.21,
+      "changePct": -0.88,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -687,7 +687,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 1704.55
+          "rate": 1710.05
         }
       ]
     },
@@ -696,9 +696,9 @@
       "name": "호주 달러",
       "unit": 1,
       "region": "미주",
-      "rate": 872.49,
-      "change": -7.26,
-      "changePct": -0.83,
+      "rate": 868.57,
+      "change": -11.18,
+      "changePct": -1.27,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -824,7 +824,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 872.49
+          "rate": 868.57
         }
       ]
     },
@@ -833,9 +833,9 @@
       "name": "캐나다 달러",
       "unit": 1,
       "region": "미주",
-      "rate": 922.48,
-      "change": -8.91,
-      "changePct": -0.96,
+      "rate": 927.01,
+      "change": -4.38,
+      "changePct": -0.47,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -961,7 +961,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 922.48
+          "rate": 927.01
         }
       ]
     },
@@ -970,9 +970,9 @@
       "name": "스위스 프랑",
       "unit": 1,
       "region": "유럽",
-      "rate": 1543.79,
-      "change": -18.57,
-      "changePct": -1.19,
+      "rate": 1548.25,
+      "change": -14.11,
+      "changePct": -0.9,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -1098,7 +1098,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 1543.79
+          "rate": 1548.25
         }
       ]
     },
@@ -1107,9 +1107,9 @@
       "name": "홍콩 달러",
       "unit": 1,
       "region": "일본·중화권",
-      "rate": 167.56,
-      "change": -1.62,
-      "changePct": -0.96,
+      "rate": 167.65,
+      "change": -1.53,
+      "changePct": -0.9,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -1235,7 +1235,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 167.56
+          "rate": 167.65
         }
       ]
     },
@@ -1244,9 +1244,9 @@
       "name": "대만 달러",
       "unit": 1,
       "region": "일본·중화권",
-      "rate": 39.96,
-      "change": -0.25,
-      "changePct": -0.62,
+      "rate": 39.88,
+      "change": -0.33,
+      "changePct": -0.82,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -1372,7 +1372,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 39.96
+          "rate": 39.88
         }
       ]
     },
@@ -1381,9 +1381,9 @@
       "name": "싱가포르 달러",
       "unit": 1,
       "region": "동남아",
-      "rate": 1016.58,
-      "change": -7.88,
-      "changePct": -0.77,
+      "rate": 1017.1,
+      "change": -7.36,
+      "changePct": -0.72,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -1509,7 +1509,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 1016.58
+          "rate": 1017.1
         }
       ]
     },
@@ -1518,9 +1518,9 @@
       "name": "태국 바트",
       "unit": 1,
       "region": "동남아",
-      "rate": 38.88,
-      "change": -0.08,
-      "changePct": -0.21,
+      "rate": 38.78,
+      "change": -0.18,
+      "changePct": -0.46,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -1646,7 +1646,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 38.88
+          "rate": 38.78
         }
       ]
     },
@@ -1655,20 +1655,16 @@
       "name": "베트남 동",
       "unit": 100,
       "region": "동남아",
-      "rate": 5.01,
-      "change": -0.1,
-      "changePct": -1.96,
+      "rate": 5.05,
+      "change": -0.01,
+      "changePct": -0.2,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-12-02",
-        "rate": 5.11
+        "date": "2026-12-03",
+        "rate": 5.06
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "rate": 5.13
-        },
         {
           "date": "2026-10-26",
           "rate": 5.12
@@ -1784,6 +1780,10 @@
         {
           "date": "2026-12-03",
           "rate": 5.06
+        },
+        {
+          "date": "2026-12-04",
+          "rate": 5.05
         }
       ]
     },
@@ -1792,9 +1792,9 @@
       "name": "필리핀 페소",
       "unit": 1,
       "region": "동남아",
-      "rate": 20.57,
-      "change": -0.18,
-      "changePct": -0.87,
+      "rate": 20.59,
+      "change": -0.16,
+      "changePct": -0.77,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -1920,7 +1920,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 20.57
+          "rate": 20.59
         }
       ]
     },
@@ -1929,20 +1929,16 @@
       "name": "인도네시아 루피아",
       "unit": 100,
       "region": "동남아",
-      "rate": 7.14,
-      "change": -0.3,
-      "changePct": -4.03,
+      "rate": 7.15,
+      "change": -0.06,
+      "changePct": -0.83,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-12-02",
-        "rate": 7.44
+        "date": "2026-12-03",
+        "rate": 7.21
       },
       "history": [
-        {
-          "date": "2026-10-23",
-          "rate": 7.34
-        },
         {
           "date": "2026-10-26",
           "rate": 7.31
@@ -2058,6 +2054,10 @@
         {
           "date": "2026-12-03",
           "rate": 7.21
+        },
+        {
+          "date": "2026-12-04",
+          "rate": 7.15
         }
       ]
     },
@@ -2066,9 +2066,9 @@
       "name": "말레이시아 링깃",
       "unit": 1,
       "region": "동남아",
-      "rate": 315.39,
-      "change": -2.84,
-      "changePct": -0.89,
+      "rate": 314.72,
+      "change": -3.51,
+      "changePct": -1.1,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -2194,7 +2194,7 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 315.39
+          "rate": 314.72
         }
       ]
     },
@@ -2203,9 +2203,9 @@
       "name": "뉴질랜드 달러",
       "unit": 1,
       "region": "미주",
-      "rate": 709.9,
-      "change": -9.92,
-      "changePct": -1.38,
+      "rate": 709.3,
+      "change": -10.52,
+      "changePct": -1.46,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -2331,15 +2331,15 @@
         },
         {
           "date": "2026-12-04",
-          "rate": 709.9
+          "rate": 709.3
         }
       ]
     }
   ],
   "official": null,
   "banks": {
-    "updatedAt": "2026-12-04T11:01:01.214+09:00",
-    "fetchedDate": "2026-12-04",
+    "updatedAt": "2026-12-05T00:59:23.599+09:00",
+    "fetchedDate": "2026-12-05",
     "source": "전국은행연합회 외환길잡이 — 은행별 주요통화 인터넷환전수수료 우대율 비교",
     "sourceUrl": "https://exchange.kfb.or.kr/page/on_commission.php",
     "note": "환전수수료율과 우대율은 각 은행이 공시한 값입니다. 고객 등급·환전 금액·이벤트에 따라 실제 적용 우대율은 달라질 수 있으므로 거래 전 해당 은행에서 확인하세요.",
