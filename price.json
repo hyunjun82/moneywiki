@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:23:44.204+09:00",
+  "updatedAt": "2026-12-05T20:07:12.956+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -1133,44 +1133,44 @@
     "fetchedDate": "2026-12-05"
   },
   "fx": {
-    "usdkrw": 1318.08,
-    "change": -7.5,
-    "changePct": -0.57,
-    "dir": "down",
+    "usdkrw": 1322.7,
+    "change": 6.31,
+    "changePct": 0.48,
+    "dir": "up",
     "changeBasis": "prevClose",
     "prevClose": {
-      "date": "2026-12-03",
-      "rate": 1325.58
+      "date": "2026-12-04",
+      "rate": 1316.39
     },
     "source": "Yahoo Finance (KRW=X)"
   },
   "intl": {
     "gold": {
       "name": "금",
-      "usdPerOz": 3820.1,
-      "changePct": 1.3,
+      "usdPerOz": 3783.3,
+      "changePct": 0.33,
       "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
         "date": "2026-12-03",
         "price": 3770.9
       },
-      "krwPerGram": 161885,
-      "krwPerDon": 607069,
+      "krwPerGram": 160888,
+      "krwPerDon": 603330,
       "source": "COMEX 금 선물 (GC=F)"
     },
     "silver": {
       "name": "은",
-      "usdPerOz": 46.5,
-      "changePct": 1.25,
+      "usdPerOz": 46.12,
+      "changePct": 0.43,
       "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
         "date": "2026-12-03",
         "price": 45.93
       },
-      "krwPerGram": 1971,
-      "krwPerDon": 7391,
+      "krwPerGram": 1961,
+      "krwPerDon": 7354,
       "source": "COMEX 은 선물 (SI=F)"
     }
   },
@@ -1209,9 +1209,9 @@
       "name": "WTI 유가",
       "symbol": "CL=F",
       "unit": "$",
-      "price": 83.07,
-      "change": -1.29,
-      "changePct": -1.53,
+      "price": 83.15,
+      "change": -1.21,
+      "changePct": -1.43,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
