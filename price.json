@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:50:57.491+09:00",
+  "updatedAt": "2026-12-05T11:23:44.204+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -20,25 +20,25 @@
         "key": "gold24",
         "name": "순금 24K",
         "userSell": {
-          "price": 592000,
-          "change": 1000,
-          "dir": "down"
+          "price": 600000,
+          "change": 8000,
+          "dir": "up"
         },
         "userBuy": {
-          "price": 684200,
-          "change": 0,
-          "dir": "none",
-          "priceExVat": 622000,
-          "changeExVat": 0
+          "price": 706200,
+          "change": 22000,
+          "dir": "up",
+          "priceExVat": 642000,
+          "changeExVat": 20000
         }
       },
       {
         "key": "gold18",
         "name": "18K",
         "userSell": {
-          "price": 435200,
-          "change": 700,
-          "dir": "down"
+          "price": 441000,
+          "change": 5800,
+          "dir": "up"
         },
         "userBuy": null
       },
@@ -46,9 +46,9 @@
         "key": "gold14",
         "name": "14K",
         "userSell": {
-          "price": 337500,
-          "change": 600,
-          "dir": "down"
+          "price": 342000,
+          "change": 4500,
+          "dir": "up"
         },
         "userBuy": null
       },
@@ -61,11 +61,11 @@
           "dir": "none"
         },
         "userBuy": {
-          "price": 256300,
-          "change": 0,
-          "dir": "none",
-          "priceExVat": 233000,
-          "changeExVat": 0
+          "price": 258500,
+          "change": 2200,
+          "dir": "up",
+          "priceExVat": 235000,
+          "changeExVat": 2000
         }
       },
       {
@@ -77,11 +77,11 @@
           "dir": "none"
         },
         "userBuy": {
-          "price": 7832,
-          "change": 264,
-          "dir": "down",
-          "priceExVat": 7120,
-          "changeExVat": 240
+          "price": 8195,
+          "change": 363,
+          "dir": "up",
+          "priceExVat": 7450,
+          "changeExVat": 330
         }
       }
     ]
@@ -1133,9 +1133,9 @@
     "fetchedDate": "2026-12-05"
   },
   "fx": {
-    "usdkrw": 1317.04,
-    "change": -8.54,
-    "changePct": -0.64,
+    "usdkrw": 1318.08,
+    "change": -7.5,
+    "changePct": -0.57,
     "dir": "down",
     "changeBasis": "prevClose",
     "prevClose": {
@@ -1147,30 +1147,30 @@
   "intl": {
     "gold": {
       "name": "금",
-      "usdPerOz": 3751.7,
-      "changePct": -0.51,
-      "dir": "down",
+      "usdPerOz": 3820.1,
+      "changePct": 1.3,
+      "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
         "date": "2026-12-03",
         "price": 3770.9
       },
-      "krwPerGram": 158861,
-      "krwPerDon": 595729,
+      "krwPerGram": 161885,
+      "krwPerDon": 607069,
       "source": "COMEX 금 선물 (GC=F)"
     },
     "silver": {
       "name": "은",
-      "usdPerOz": 45.49,
-      "changePct": -0.96,
-      "dir": "down",
+      "usdPerOz": 46.5,
+      "changePct": 1.25,
+      "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
         "date": "2026-12-03",
         "price": 45.93
       },
-      "krwPerGram": 1926,
-      "krwPerDon": 7223,
+      "krwPerGram": 1971,
+      "krwPerDon": 7391,
       "source": "COMEX 은 선물 (SI=F)"
     }
   },
@@ -1179,9 +1179,9 @@
       "name": "미 10년물 국채금리",
       "symbol": "^TNX",
       "unit": "%",
-      "price": 5,
-      "change": -0.07,
-      "changePct": -1.46,
+      "price": 5.02,
+      "change": -0.05,
+      "changePct": -1.06,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -1194,9 +1194,9 @@
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
       "unit": "pt",
-      "price": 104.89,
-      "change": -0.15,
-      "changePct": -0.14,
+      "price": 104.95,
+      "change": -0.1,
+      "changePct": -0.09,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -1209,9 +1209,9 @@
       "name": "WTI 유가",
       "symbol": "CL=F",
       "unit": "$",
-      "price": 82.21,
-      "change": -2.15,
-      "changePct": -2.55,
+      "price": 83.07,
+      "change": -1.29,
+      "changePct": -1.53,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
