@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:31:03.040+09:00",
+  "updatedAt": "2026-12-07T03:11:44.356+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -11,7 +11,7 @@
   "retail": {
     "source": "종로금거래소",
     "sourceUrl": "https://www.jongrogx.com/",
-    "quoteDate": "2026-12-06",
+    "quoteDate": "2026-12-07",
     "unit": "원/돈",
     "vatIncludedBuy": true,
     "note": "살 때 가격은 부가세 10%를 포함한 실제 결제 금액입니다(종로금거래소 원문 고시가에 부가세를 더한 값).",
@@ -100,13 +100,6 @@
       "changePct": 1.37
     },
     "history": [
-      {
-        "date": "2026-04-30",
-        "krwPerGram": 217240,
-        "krwPerDon": 814650,
-        "change": 180,
-        "changePct": 0.08
-      },
       {
         "date": "2026-05-04",
         "krwPerGram": 216530,
@@ -1123,12 +1116,12 @@
         "changePct": 1.37
       }
     ],
-    "fetchedDate": "2026-12-06"
+    "fetchedDate": "2026-12-07"
   },
   "fx": {
-    "usdkrw": 1322.7,
-    "change": 6.31,
-    "changePct": 0.48,
+    "usdkrw": 1318.08,
+    "change": 1.69,
+    "changePct": 0.13,
     "dir": "up",
     "changeBasis": "prevClose",
     "prevClose": {
@@ -1148,8 +1141,8 @@
         "date": "2026-12-03",
         "price": 3770.9
       },
-      "krwPerGram": 160888,
-      "krwPerDon": 603330,
+      "krwPerGram": 160326,
+      "krwPerDon": 601223,
       "source": "COMEX 금 선물 (GC=F)"
     },
     "silver": {
@@ -1162,8 +1155,8 @@
         "date": "2026-12-03",
         "price": 45.93
       },
-      "krwPerGram": 1961,
-      "krwPerDon": 7354,
+      "krwPerGram": 1955,
+      "krwPerDon": 7331,
       "source": "COMEX 은 선물 (SI=F)"
     }
   },
