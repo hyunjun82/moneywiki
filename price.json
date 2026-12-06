@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:07:12.956+09:00",
+  "updatedAt": "2026-12-06T10:37:48.371+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -11,7 +11,7 @@
   "retail": {
     "source": "종로금거래소",
     "sourceUrl": "https://www.jongrogx.com/",
-    "quoteDate": "2026-12-05",
+    "quoteDate": "2026-12-06",
     "unit": "원/돈",
     "vatIncludedBuy": true,
     "note": "살 때 가격은 부가세 10%를 포함한 실제 결제 금액입니다(종로금거래소 원문 고시가에 부가세를 더한 값).",
@@ -100,13 +100,6 @@
       "changePct": 1.37
     },
     "history": [
-      {
-        "date": "2026-04-29",
-        "krwPerGram": 217060,
-        "krwPerDon": 813975,
-        "change": -1670,
-        "changePct": -0.76
-      },
       {
         "date": "2026-04-30",
         "krwPerGram": 217240,
@@ -1130,7 +1123,7 @@
         "changePct": 1.37
       }
     ],
-    "fetchedDate": "2026-12-05"
+    "fetchedDate": "2026-12-06"
   },
   "fx": {
     "usdkrw": 1322.7,
