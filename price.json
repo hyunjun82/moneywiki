@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:30:14.712+09:00",
+  "updatedAt": "2026-12-14T09:06:02.309+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -11,7 +11,7 @@
   "retail": {
     "source": "종로금거래소",
     "sourceUrl": "https://www.jongrogx.com/",
-    "quoteDate": "2026-12-13",
+    "quoteDate": "2026-12-14",
     "unit": "원/돈",
     "vatIncludedBuy": true,
     "note": "살 때 가격은 부가세 10%를 포함한 실제 결제 금액입니다(종로금거래소 원문 고시가에 부가세를 더한 값).",
@@ -1119,10 +1119,10 @@
     "fetchedDate": "2026-12-07"
   },
   "fx": {
-    "usdkrw": 1323.7,
-    "change": -2.21,
-    "changePct": -0.17,
-    "dir": "down",
+    "usdkrw": 1326.28,
+    "change": 0.37,
+    "changePct": 0.03,
+    "dir": "up",
     "changeBasis": "prevClose",
     "prevClose": {
       "date": "2026-12-11",
@@ -1133,30 +1133,30 @@
   "intl": {
     "gold": {
       "name": "금",
-      "usdPerOz": 3743.7,
-      "changePct": -0.06,
-      "dir": "down",
+      "usdPerOz": 3761.5,
+      "changePct": 0.48,
+      "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-12-10",
-        "price": 3745.8
+        "date": "2026-12-11",
+        "price": 3743.7
       },
-      "krwPerGram": 159324,
-      "krwPerDon": 597465,
+      "krwPerGram": 160394,
+      "krwPerDon": 601478,
       "source": "COMEX 금 선물 (GC=F)"
     },
     "silver": {
       "name": "은",
-      "usdPerOz": 43.68,
-      "changePct": -0.5,
-      "dir": "down",
+      "usdPerOz": 44.09,
+      "changePct": 1.84,
+      "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-12-10",
-        "price": 43.9
+        "date": "2026-12-11",
+        "price": 43.29
       },
-      "krwPerGram": 1859,
-      "krwPerDon": 6971,
+      "krwPerGram": 1880,
+      "krwPerDon": 7050,
       "source": "COMEX 은 선물 (SI=F)"
     }
   },
@@ -1181,13 +1181,13 @@
       "symbol": "DX-Y.NYB",
       "unit": "pt",
       "price": 105.49,
-      "change": -0.18,
-      "changePct": -0.17,
+      "change": -0.02,
+      "changePct": -0.02,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-12-10",
-        "price": 105.67
+        "date": "2026-12-11",
+        "price": 105.51
       },
       "source": "Yahoo Finance (DX-Y.NYB)"
     },
@@ -1195,14 +1195,14 @@
       "name": "WTI 유가",
       "symbol": "CL=F",
       "unit": "$",
-      "price": 77.2,
-      "change": -4.71,
-      "changePct": -5.75,
-      "dir": "down",
+      "price": 77.25,
+      "change": 0.05,
+      "changePct": 0.06,
+      "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
-        "date": "2026-12-10",
-        "price": 81.91
+        "date": "2026-12-11",
+        "price": 77.2
       },
       "source": "Yahoo Finance (CL=F)"
     }
