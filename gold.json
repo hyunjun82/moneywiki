@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:00:05.209+09:00",
+  "updatedAt": "2026-12-18T15:30:06.019+09:00",
   "date": "2026-12-18",
   "retail": {
     "source": "한국금거래소",
@@ -9,14 +9,14 @@
     "note": "한국금거래소 고시. 살 때는 부가세 10% 포함, 하루 여러 차례 고시됩니다. 18K·14K 살 때는 제품 시세가 적용됩니다.",
     "latest": {
       "date": "2026-12-18",
-      "round": 4,
-      "time": "10:38:11",
-      "buy": 703000,
+      "round": 5,
+      "time": "15:20:54",
+      "buy": 697000,
       "sell": 606000,
       "k18": 445500,
       "k14": 345500,
-      "s18": 516705,
-      "s14": 400710
+      "s18": 512295,
+      "s14": 397290
     },
     "prevClose": {
       "date": "2026-12-17",
@@ -28,14 +28,31 @@
       "k14": 345500
     },
     "change": {
-      "buy": 1000,
-      "buyPct": 0.14,
+      "buy": -5000,
+      "buyPct": -0.71,
       "sell": 0,
       "sellPct": 0,
       "k18": 0,
       "k14": 0
     },
     "quotes": [
+      {
+        "date": "2026-12-18",
+        "round": 5,
+        "time": "15:20:54",
+        "buy": 697000,
+        "sell": 606000,
+        "k18": 445500,
+        "k14": 345500,
+        "platinum": {
+          "buy": 248000,
+          "sell": 201000
+        },
+        "silver": {
+          "buy": 7720,
+          "sell": 6600
+        }
+      },
       {
         "date": "2026-12-18",
         "round": 4,
@@ -157,31 +174,31 @@
       }
     ],
     "platinum": {
-      "buy": 250000,
-      "sell": 203000,
+      "buy": 248000,
+      "sell": 201000,
       "prevBuy": 247000,
       "prevSell": 200000
     },
     "silver": {
-      "buy": 7790,
-      "sell": 6660,
+      "buy": 7720,
+      "sell": 6600,
       "prevBuy": 7740,
       "prevSell": 6620
     }
   },
   "reference": {
-    "xauUsd": 3693.5,
-    "usdKrw": 1343.48,
-    "asOf": "2026-12-18T14:59:59.000+09:00",
-    "basePerGram": 159536.61,
-    "basePerDon": 598262,
+    "xauUsd": 3694.6,
+    "usdKrw": 1337.58,
+    "asOf": "2026-12-18T15:29:59.000+09:00",
+    "basePerGram": 158883.3,
+    "basePerDon": 595812,
     "formula": "xauUsd / 31.1034768 * usdKrw * 3.75",
     "source": "COMEX 금 선물(GC=F) × USD/KRW — Yahoo Finance"
   },
   "intl": {
-    "xagUsd": 42.93,
-    "silverBasePerGram": 1854.1,
-    "silverBasePerDon": 6953,
+    "xagUsd": 43.05,
+    "silverBasePerGram": 1851.12,
+    "silverBasePerDon": 6942,
     "source": "COMEX 은 선물(SI=F) × USD/KRW — Yahoo Finance"
   },
   "wholesale": {
@@ -233,14 +250,14 @@
     ]
   },
   "derived": {
-    "spread": 97000,
-    "spreadPct": 13.8,
+    "spread": 91000,
+    "spreadPct": 13.06,
     "breakdown": {
-      "gold": 598262,
-      "craft": 40829,
-      "vat": 63909
+      "gold": 595812,
+      "craft": 37824,
+      "vat": 63364
     },
-    "sellVsBase": 7738,
+    "sellVsBase": 10188,
     "k18Theory": 454500,
     "k18Gap": -9000,
     "k14Theory": 354510,
@@ -3442,11 +3459,11 @@
       },
       {
         "date": "2026-12-18",
-        "buy": 703000,
+        "buy": 697000,
         "sell": 606000,
         "k18": 445500,
         "k14": 345500,
-        "rounds": 4
+        "rounds": 5
       }
     ],
     "days": 400,
