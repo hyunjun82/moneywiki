@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:30:05.099+09:00",
+  "updatedAt": "2026-12-18T21:00:04.762+09:00",
   "date": "2026-12-18",
   "retail": {
     "source": "한국금거래소",
@@ -187,18 +187,18 @@
     }
   },
   "reference": {
-    "xauUsd": 3668.3,
-    "usdKrw": 1345.38,
-    "asOf": "2026-12-18T20:29:50.000+09:00",
-    "basePerGram": 158672.21,
-    "basePerDon": 595021,
+    "xauUsd": 3665.7,
+    "usdKrw": 1345.72,
+    "asOf": "2026-12-18T21:00:02.000+09:00",
+    "basePerGram": 158599.82,
+    "basePerDon": 594749,
     "formula": "xauUsd / 31.1034768 * usdKrw * 3.75",
     "source": "COMEX 금 선물(GC=F) × USD/KRW — Yahoo Finance"
   },
   "intl": {
-    "xagUsd": 42.76,
-    "silverBasePerGram": 1849.58,
-    "silverBasePerDon": 6936,
+    "xagUsd": 42.7,
+    "silverBasePerGram": 1847.24,
+    "silverBasePerDon": 6927,
     "source": "COMEX 은 선물(SI=F) × USD/KRW — Yahoo Finance"
   },
   "wholesale": {
@@ -253,11 +253,11 @@
     "spread": 91000,
     "spreadPct": 13.06,
     "breakdown": {
-      "gold": 595021,
-      "craft": 38615,
+      "gold": 594749,
+      "craft": 38887,
       "vat": 63364
     },
-    "sellVsBase": 10979,
+    "sellVsBase": 11251,
     "k18Theory": 454500,
     "k18Gap": -9000,
     "k14Theory": 354510,
