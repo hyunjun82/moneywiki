@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:36:19.070+09:00",
+  "updatedAt": "2026-12-19T11:44:48.413+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -20,25 +20,25 @@
         "key": "gold24",
         "name": "순금 24K",
         "userSell": {
-          "price": 606000,
-          "change": 0,
-          "dir": "none"
+          "price": 605000,
+          "change": 1000,
+          "dir": "down"
         },
         "userBuy": {
-          "price": 697400,
-          "change": 5500,
+          "price": 696300,
+          "change": 1100,
           "dir": "down",
-          "priceExVat": 634000,
-          "changeExVat": 5000
+          "priceExVat": 633000,
+          "changeExVat": 1000
         }
       },
       {
         "key": "gold18",
         "name": "18K",
         "userSell": {
-          "price": 445500,
-          "change": 0,
-          "dir": "none"
+          "price": 444700,
+          "change": 800,
+          "dir": "down"
         },
         "userBuy": null
       },
@@ -46,9 +46,9 @@
         "key": "gold14",
         "name": "14K",
         "userSell": {
-          "price": 345500,
-          "change": 0,
-          "dir": "none"
+          "price": 344900,
+          "change": 600,
+          "dir": "down"
         },
         "userBuy": null
       },
@@ -62,10 +62,10 @@
         },
         "userBuy": {
           "price": 253000,
-          "change": 11000,
-          "dir": "down",
+          "change": 0,
+          "dir": "none",
           "priceExVat": 230000,
-          "changeExVat": 10000
+          "changeExVat": 0
         }
       },
       {
@@ -77,11 +77,11 @@
           "dir": "none"
         },
         "userBuy": {
-          "price": 7722,
-          "change": 22,
-          "dir": "down",
-          "priceExVat": 7020,
-          "changeExVat": 20
+          "price": 7755,
+          "change": 33,
+          "dir": "up",
+          "priceExVat": 7050,
+          "changeExVat": 30
         }
       }
     ]
@@ -1120,13 +1120,13 @@
   },
   "fx": {
     "usdkrw": 1344.02,
-    "change": -9.18,
-    "changePct": -0.68,
-    "dir": "down",
+    "change": 5.22,
+    "changePct": 0.39,
+    "dir": "up",
     "changeBasis": "prevClose",
     "prevClose": {
-      "date": "2026-12-17",
-      "rate": 1353.2
+      "date": "2026-12-18",
+      "rate": 1338.8
     },
     "source": "Yahoo Finance (KRW=X)"
   },
