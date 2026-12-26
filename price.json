@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:53:16.910+09:00",
+  "updatedAt": "2026-12-26T14:41:15.700+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -21,15 +21,15 @@
         "name": "순금 24K",
         "userSell": {
           "price": 605000,
-          "change": 3000,
-          "dir": "down"
+          "change": 0,
+          "dir": "none"
         },
         "userBuy": {
           "price": 686400,
-          "change": 4400,
-          "dir": "down",
+          "change": 0,
+          "dir": "none",
           "priceExVat": 624000,
-          "changeExVat": 4000
+          "changeExVat": 0
         }
       },
       {
@@ -37,8 +37,8 @@
         "name": "18K",
         "userSell": {
           "price": 444700,
-          "change": 2200,
-          "dir": "down"
+          "change": 0,
+          "dir": "none"
         },
         "userBuy": null
       },
@@ -47,8 +47,8 @@
         "name": "14K",
         "userSell": {
           "price": 344900,
-          "change": 1700,
-          "dir": "down"
+          "change": 0,
+          "dir": "none"
         },
         "userBuy": null
       },
@@ -61,11 +61,11 @@
           "dir": "none"
         },
         "userBuy": {
-          "price": 264000,
-          "change": 0,
-          "dir": "none",
-          "priceExVat": 240000,
-          "changeExVat": 0
+          "price": 262900,
+          "change": 1100,
+          "dir": "down",
+          "priceExVat": 239000,
+          "changeExVat": 1000
         }
       },
       {
@@ -78,10 +78,10 @@
         },
         "userBuy": {
           "price": 7612,
-          "change": 22,
-          "dir": "down",
+          "change": 0,
+          "dir": "none",
           "priceExVat": 6920,
-          "changeExVat": 20
+          "changeExVat": 0
         }
       }
     ]
