@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:01:34.870+09:00",
+  "updatedAt": "2026-12-27T08:35:45.753+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -11,7 +11,7 @@
   "retail": {
     "source": "종로금거래소",
     "sourceUrl": "https://www.jongrogx.com/",
-    "quoteDate": "2026-12-26",
+    "quoteDate": "2026-12-27",
     "unit": "원/돈",
     "vatIncludedBuy": true,
     "note": "살 때 가격은 부가세 10%를 포함한 실제 결제 금액입니다(종로금거래소 원문 고시가에 부가세를 더한 값).",
@@ -1180,9 +1180,9 @@
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
       "unit": "pt",
-      "price": 106.06,
-      "change": -0.31,
-      "changePct": -0.29,
+      "price": 106.12,
+      "change": -0.25,
+      "changePct": -0.23,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
@@ -1195,9 +1195,9 @@
       "name": "WTI 유가",
       "symbol": "CL=F",
       "unit": "$",
-      "price": 80.93,
-      "change": -0.36,
-      "changePct": -0.44,
+      "price": 80.63,
+      "change": -0.66,
+      "changePct": -0.81,
       "dir": "down",
       "changeBasis": "prevClose",
       "prevClose": {
