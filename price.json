@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:54:43.190+09:00",
+  "updatedAt": "2026-12-27T19:04:47.410+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -1133,30 +1133,30 @@
   "intl": {
     "gold": {
       "name": "금",
-      "usdPerOz": 3646.7,
-      "changePct": 0.78,
+      "usdPerOz": 3651.5,
+      "changePct": 0.91,
       "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
         "date": "2026-12-23",
         "price": 3618.6
       },
-      "krwPerGram": 156261,
-      "krwPerDon": 585979,
+      "krwPerGram": 156466,
+      "krwPerDon": 586748,
       "source": "COMEX 금 선물 (GC=F)"
     },
     "silver": {
       "name": "은",
-      "usdPerOz": 42.75,
-      "changePct": 3.12,
+      "usdPerOz": 42.81,
+      "changePct": 3.25,
       "dir": "up",
       "changeBasis": "prevClose",
       "prevClose": {
         "date": "2026-12-23",
         "price": 41.46
       },
-      "krwPerGram": 1832,
-      "krwPerDon": 6870,
+      "krwPerGram": 1834,
+      "krwPerDon": 6878,
       "source": "COMEX 은 선물 (SI=F)"
     }
   },
