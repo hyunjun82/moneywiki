@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:16:42.546+09:00",
+  "updatedAt": "2027-01-02T10:10:23.546+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -26,10 +26,10 @@
         },
         "userBuy": {
           "price": 675400,
-          "change": 1100,
-          "dir": "up",
+          "change": 0,
+          "dir": "none",
           "priceExVat": 614000,
-          "changeExVat": 1000
+          "changeExVat": 0
         }
       },
       {
@@ -62,10 +62,10 @@
         },
         "userBuy": {
           "price": 275000,
-          "change": 13200,
-          "dir": "up",
+          "change": 0,
+          "dir": "none",
           "priceExVat": 250000,
-          "changeExVat": 12000
+          "changeExVat": 0
         }
       },
       {
@@ -77,11 +77,11 @@
           "dir": "none"
         },
         "userBuy": {
-          "price": 7568,
-          "change": 66,
-          "dir": "up",
-          "priceExVat": 6880,
-          "changeExVat": 60
+          "price": 7557,
+          "change": 11,
+          "dir": "down",
+          "priceExVat": 6870,
+          "changeExVat": 10
         }
       }
     ]
@@ -1120,13 +1120,13 @@
   },
   "fx": {
     "usdkrw": 1326.8,
-    "change": -6.81,
-    "changePct": -0.51,
+    "change": -3.75,
+    "changePct": -0.28,
     "dir": "down",
     "changeBasis": "prevClose",
     "prevClose": {
-      "date": "2026-12-31",
-      "rate": 1333.61
+      "date": "2026-12-30",
+      "rate": 1330.55
     },
     "source": "Yahoo Finance (KRW=X)"
   },
