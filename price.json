@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:10:23.546+09:00",
+  "updatedAt": "2027-01-02T16:53:11.922+09:00",
   "sources": [
     "retail:jongrogx",
     "krx:data.go.kr",
@@ -1120,13 +1120,13 @@
   },
   "fx": {
     "usdkrw": 1326.8,
-    "change": -3.75,
-    "changePct": -0.28,
+    "change": -6.81,
+    "changePct": -0.51,
     "dir": "down",
     "changeBasis": "prevClose",
     "prevClose": {
-      "date": "2026-12-30",
-      "rate": 1330.55
+      "date": "2026-12-31",
+      "rate": 1333.61
     },
     "source": "Yahoo Finance (KRW=X)"
   },
